@@ -265,3 +265,63 @@ https://protobuf.dev/editions/features/ 介绍了当前启用的feature。
 这是c++版本才有的特性，用于优化message创建过程中的内存使用，核心思想是预分配迟回收
 ## UPB
 把protobuf的核心用c实现了一遍，来实现被其他语言来包装，
+# 34.1
+## absel使用了20260107.1
+编译时手动添加CMAKE_DEBUG_POSTFIX=d和BUILD_SHARED_LIBS=on
+在cmakeList.txt中手动添加了
+```
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+```
+选中了ABSL_BUILD_MONOLITHIC_SHARED_LIBS和ABSL_PROPAGATE_CXX_STD
+install的时候有时候会找不到config时动态生成的options-pinned.h和abslConfig.cmake，重新config重新generate就可以了
+## protoBuf
+编译为dll
+## 测试
+实际写了个proto，发现edition现在只能用2023
+package相当于命名空间，不要跟程序的命名空间一样，这样message的名字与主程序结构体的名字不会混淆
+由于abseil和protoBuf都使用了dll，要定义两个宏
+## js怎么用protobuf
+安装 `npm install --save-dev @protocolbuffers/protoc-gen-js`
+安装 protobuf
+### step
+- 在电脑新建一个文件夹`E:\work\babylon\dev`
+- 在Node.js command prompt中进入这个文件夹，输入`npm init -y`，这条命令会在文件夹中生成一个 `package.json` 文件。这个文件用来记录项目的名称、版本、依赖包等信息。
+- 继续在Node.js command prompt运行`npm install --save-dev @protocolbuffers/protoc-gen-js`，这样就下载了proto-gen-js的相关文件
+- 准备好proto文件和输出文件夹js，在普通cmd中使用以下命令
+```
+.\protoc --proto_path="e:\work\babylon\dev\proto" --plugin=protoc-gen-js="e:\work\babylon\dev\node_modules\.bin\protoc-gen-js.cmd" --js_out=import_style=closure,binary:"e:\work\babylon\dev\proto\js" "e:\work\babylon\dev\proto\*.proto"
+```
+  确实生成了js文件
+- 然后就可以在js中使用这些js函数了
+- 还需要先下载protobuf的js库，再离线使用
+# 3.18.0
+## 编译
+选中protobuf_BUILD_SHARED_LIBS,取消protobuf_MSVC_STATIC
+## 使用
+proto文件现在要使用synatax="proto3";标量field前面可以加optional
+准备好cpp，csharp，js的输出文件夹，打开普通cmd窗口，一条命令就可以输出三种语言的文件
+```
+.\protoc.exe --proto_path="E:\work\testLocalRepo1\YRVR\YRVR-Qt\proto" --cpp_out="E:\work\testLocalRepo1\YRVR\YRVR-Qt\proto\cpp" --csharp_out="E:\work\testLocalRepo1\YRVR\YRVR-Qt\proto\csharp" --js_out=library="yrvrpb",binary:"E:\work\testLocalRepo1\YRVR\YRVR-Qt\proto\js" TrackData.proto JoyStickData.proto EyeMatrixData.proto GestureData.proto ViewConfig.proto globalConfig.proto SetOtherData.proto ViewPositionData.proto DrawData.proto Gizmos.proto
+```
+说import_style默认就是closure
+## vs项目
+使用动态的protobuf，要加入宏PROTOBUF_USE_DLLS和库libprotobufd.lib
+## js项目
+- 先在protobuf源码中编译生成`google-protobuf.js`文件
+  用npm cmd进入`D:\download\SrcBuild\protobuf-3.18.0\js`
+  ```
+    npm install
+  ```
+  下载了一堆依赖库在文件夹node_modules，以及package-lock.json
+  把编译好的protoc.exe和依赖dll等复制到`D:\download\SrcBuild\protobuf-3.18.0\src`，等一会用
+  ```
+    npx gulp dist
+  ```
+  生成了google-protobuf.js和`D:\download\SrcBuild\protobuf-3.18.0\js\google\protobuf`
+    这文件夹里的好像是一些通用的数据结构的js函数
+  网页上说好像还需要几个js，如arith.js, constants.js, decoder.js, encoder.js, map.js, message.js, reader.js, utils.js, writer.js，放在bin的子文件夹
+  现在可能不再需要protoc-gen-js插件了，因为这个版本的protoc直接可以生成js_out
+- 然后把google-protobuf.js和`D:\download\SrcBuild\protobuf-3.18.0\js\google\protobuf`复制到我的js项目中的js文件夹即可
+- 提前用protoc生成的js文件，ai建议放在js文件夹中
+- 把html和css和babylon和websocket的脚本放在项目文件夹中

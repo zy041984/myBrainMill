@@ -282,8 +282,8 @@ OSG视口左下角为原点
 ```
 struct myCPM :public osg::CullSettings::ClampProjectionMatrixCallback
 {
-	virtual bool clampProjectionMatrixImplementation(osg::Matrixf& projection, double& znear, double& zfar) const { return true; }
-	virtual bool clampProjectionMatrixImplementation(osg::Matrixd& projection, double& znear, double& zfar)const { return true; }
+	virtual bool clampProjectionMatrixImplementation(osg::Matrixf& projection, double& znear, double& zfar) const { return false; }
+	virtual bool clampProjectionMatrixImplementation(osg::Matrixd& projection, double& znear, double& zfar)const { return false; }
 };
 viewer->getCamera()->setClampProjectionMatrixCallback(new myCPM);
 ```
@@ -343,5 +343,8 @@ cam->setCullingMode(osg::Camera::ENABLE_ALL_CULLING);
 # osgEarth::GeoPoint
 绝对高度指的是平均海平面MSL为基准的高度
 
+# osgEarth::GeoPoint::createWorldToLocal
+计算了那个LLH点的东北天方向向量
+代码上返回了${\mathop{{}}\nolimits^{{{ \left[ {\begin{array}{*{20}{l}}{east}\\{north}\\{up}\\{LLHToXYZ}\end{array}} \right] }\mathop{{}}\nolimits^{{-1}}}}}$,数学上是$M\mathop{{}}\nolimits_{{本地ENU}}^{{OSG}}$
 # osgEarth::Viewpoing
 range指的是eye与center的距离，会被赋给EarthManipulator的_distance

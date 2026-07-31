@@ -188,3 +188,20 @@ props[ctkEventConstants::EVENT_TOPIC] = "com/e/rtr/ED";
 [CTK框架(十):PluginAdmin插件_ctk插件卸载-CSDN博客](https://blog.csdn.net/haokan123456789/article/details/142186420)
 没找到pluginAdmin这个类
 [CTK框架(十一):使用的常见问题-CSDN博客](https://blog.csdn.net/haokan123456789/article/details/142704519)
+
+总结
+接口文件
+把纯虚类声明为接口Q_DECLARE_INTERFACE(接口类名A, 接口的字符串标识)
+
+向Qt的插件框架声明，希望将xxx插件放入到框架中。Q_PLUGIN_METADATA(IID "xgis_mapplot_ui_plugin")
+
+
+实现文件
+我这个类实现了这个接口类Q_INTERFACES(接口类名A)
+
+我这个类提供服务 registerService<接口类名A>
+
+插件Activator类
+继承于ctkPluginActivator，这是个接口类，负责plugin的start和stop
+Q_INTERFACES(ctkPluginActivator)
+Q_PLUGIN_METADATA(IID "xxx")//向Qt的插件框架声明，希望将xxx插件放入到框架中。这个xxx

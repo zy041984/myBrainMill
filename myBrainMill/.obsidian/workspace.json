@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "2951b0335f3f17fc",
+        "id": "aa722c6ea077122c",
         "type": "tabs",
         "children": [
           {
-            "id": "4ec1cbd24a07d62e",
+            "id": "046df71b30f7a2b5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "法语生词本导入用.md",
+                "file": "摘要/书法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "法语生词本导入用"
+              "title": "书法"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 293.5
+    "width": 283.5
   },
   "right": {
     "id": "9b65562fd8aa4295",
@@ -169,36 +169,37 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "4ec1cbd24a07d62e",
+  "active": "046df71b30f7a2b5",
   "lastOpenFiles": [
-    "编程/杂/跨平台开发.md",
-    "编程/杂/VS Code.md",
-    "编程/3rdParty/spdLog.md",
-    "摘要/健康/青少年运动员体能训练.md",
-    "摘要/健康/正念mindful awareness.md",
-    "摘要/科学/SELF.md",
-    "摘要/科学/象与骑象人.md",
-    "摘要/文学/哈利波特.md",
-    "摘要/毛.md",
-    "摘要/书法.md",
-    "摘要/学习观.md",
-    "WebSocket.md",
-    "https.md",
-    "法语生词本导入用.md",
-    "编程/Qt/QWiget.md",
+    "输入方案/reStructuredText.md",
+    "输入方案/Sphinx.md",
+    "输入方案/obsidian-md.md",
+    "编程/Qt/QPixmap.md",
     "编程/Qt/Qt窗口.md",
-    "编程/Graphics/UE4.md",
-    "编程/OSG/3d tiles.md",
-    "编程/Windows/PE.md",
+    "编程/Qt/QWiget.md",
+    "编程/Qt/UI布局.md",
+    "编程/Qt/Qt Installer Framework.md",
+    "编程/Qt/QStyleSheet.md",
+    "编程/Qt/QStyle.md",
+    "编程/Qt/QString的编码转化.md",
+    "编程/Qt/QPicture.md",
+    "编程/Qt/QPainter.md",
+    "编程/Qt/QPaintDevice.md",
+    "编程/Qt/QImage.md",
+    "编程/Qt/Paint System.md",
+    "编程/Qt/Git+Obsidian维护本库.md",
+    "编程/Qt/字体.md",
+    "编程/Qt/翻译.md",
+    "编程/Qt/安装.md",
     "编程/OSG/WTMS和WMS.md",
     "编程/OSG/virtualPlanetBuilder.md",
     "编程/OSG/UE4.md",
     "编程/OSG/shp矢量文件.md",
     "编程/OSG/osgEarth学习.md",
     "编程/OSG/osg输出中文的text.md",
-    "编程/OSG/osg和qt.md",
     "编程/Qt/QFontMetrics2.png",
     "编程/Qt/QFontMetrics1.jpg",
+    "编程/babylon",
     "编程/3rdParty/How to Make a GIF in GIMP.mhtml",
     "编程/Qt/QFontMetrics2.png.crdownload",
     "编程/Qt/QFontMetrics1.jpg.crdownload",
@@ -207,7 +208,6 @@
     "输入方案",
     "编程/加密授权",
     "编程/Windows",
-    "编程/SDL",
-    "编程/Qt"
+    "编程/SDL"
   ]
 }
