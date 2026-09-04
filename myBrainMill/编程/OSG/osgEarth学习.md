@@ -309,6 +309,8 @@ cam->setCullingMode(osg::Camera::ENABLE_ALL_CULLING);
 `setByMatrix`能在OnKeyHandle中改变视点，顺序是先平移到_center即LLH指定的osg世界点，再旋转_centerRotation，即经纬度以及绕x转90，再旋转_rotation,即heading和pitch，再平移xy，再沿z轴平移_dist。
 `setByMatrix`用的是是场景坐标系到GLCameraosg的变换矩阵
 即数学上的$M\mathop{{}}\nolimits_{{OSG}}^{{GLCamera}}$
+`getInverseMatrix`返回的是相机GL系到场景坐标系的变换矩阵
+即数学上的$M\mathop{{}}\nolimits_{{GLCamera}}^{{OSG}}$
 
 可以通过getViewpoint知道`_center`，再根据computeCenterRotation的方法反算出`_centerRotation`，通过getRotation获得`_rotation`
 `computeCenterRotation`好像专门计算`_centerRotation`
@@ -324,6 +326,7 @@ cam->setCullingMode(osg::Camera::ENABLE_ALL_CULLING);
 中键rotate修改了_rotation
 左键pan修改了_center和_centerRotation
 右键zoom主要修改了`_distance`，`_center`和`_centerRotation`稍有改变
+
 
 # 相机矩阵
 主camera加slave与Manipulator的结论
