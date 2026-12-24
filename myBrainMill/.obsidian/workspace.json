@@ -4,24 +4,53 @@
     "type": "split",
     "children": [
       {
-        "id": "5b9c11c3743bcf25",
+        "id": "bc3c5a9f41b79d1a",
         "type": "tabs",
         "children": [
           {
-            "id": "2b146b86e27c2f0c",
+            "id": "18c9c7f35b780063",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "编程/3rdParty/国际化库.md",
+                "file": "编程/Qt/Qt Installer Framework.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "国际化库"
+              "title": "Qt Installer Framework"
+            }
+          },
+          {
+            "id": "c207549b8395ca50",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "编程/cpp/chrono.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "chrono"
+            }
+          },
+          {
+            "id": "d1c40b67500d8299",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "摘要/法语生词本导入用.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "法语生词本导入用"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -94,7 +123,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "编程/3rdParty/ProtoBuf.md",
+                "file": "摘要/毛.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +133,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "ProtoBuf 的反向链接列表"
+              "title": "毛 的反向链接列表"
             }
           },
           {
@@ -113,12 +142,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "法语生词本导入用.md",
+                "file": "摘要/毛.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "法语生词本导入用 的出链列表"
+              "title": "毛 的出链列表"
             }
           },
           {
@@ -142,13 +171,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "编程/3rdParty/ProtoBuf.md",
+                "file": "摘要/毛.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "ProtoBuf 的大纲"
+              "title": "毛 的大纲"
             }
           }
         ],
@@ -170,34 +199,34 @@
       "command-palette:打开命令面板": false
     }
   },
-  "active": "2b146b86e27c2f0c",
+  "active": "d1c40b67500d8299",
   "lastOpenFiles": [
-    "编程/3rdParty/ASIO.md",
-    "编程/3rdParty/assimp.md",
-    "编程/3rdParty/ceres.md",
-    "编程/3rdParty/CTK.md",
-    "编程/3rdParty/doxygen.md",
-    "编程/3rdParty/FFMpeg.md",
-    "编程/3rdParty/giflib.md",
-    "编程/3rdParty/libarchive.md",
-    "编程/3rdParty/log4cpp.md",
-    "编程/3rdParty/ProtoBuf.md",
-    "编程/3rdParty/spdLog.md",
-    "编程/3rdParty/vrpn.md",
-    "编程/3rdParty/yaml-cpp.md",
-    "编程/3rdParty/ZeroMQ.md",
-    "编程/加密授权/深盾.md",
-    "编程/杂/程序的文件图标.md",
-    "编程/杂/程序闪退的找错过程.md",
-    "编程/杂/共享文件夹.md",
-    "编程/杂/跨平台开发.md",
-    "编程/杂/图像文件.md",
-    "编程/杂/显示器的问题.md",
+    "输入方案/obsidian-md.md",
+    "编程/cpp/头文件.md",
+    "编程/cpp/chrono.md",
     "编程/杂/字符编码.md",
-    "编程/杂/CMake.md",
-    "编程/杂/SourceInsight4.md",
-    "编程/杂/VS Code.md",
-    "编程/babylon/babylon.md",
+    "编程/杂/bazel.md",
+    "编程/加密授权/深盾.md",
+    "编程/Qt/Qt窗口.md",
+    "编程/Qt/QWiget.md",
+    "编程/Qt/UI布局.md",
+    "摘要/学习观.md",
+    "摘要/书法.md",
+    "摘要/毛.md",
+    "摘要/法语生词本导入用.md",
+    "GIS/Geoserver.md",
+    "windows系统.md",
+    "AI.md",
+    "编程/OSG/osgEarth学习.md",
+    "编程/OSG/osg输出中文的text.md",
+    "编程/OSG/osg和qt.md",
+    "编程/OSG/OpenSceneGraph编译.md",
+    "编程/OSG/OpenSceneGraph.md",
+    "编程/OSG/gltf.md",
+    "编程/OSG/学习结果.md",
+    "编程/OSG/倾斜摄影.md",
+    "编程/OSG/几何节点的透明和图层.md",
+    "编程/OSG/编译.md",
     "编程/Qt/QFontMetrics2.png",
     "编程/Qt/QFontMetrics1.jpg",
     "未命名.base",

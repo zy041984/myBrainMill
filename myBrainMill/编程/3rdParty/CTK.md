@@ -31,6 +31,18 @@ CTK_PLUGIN_org.commontk.plugingenerator.ui
 CTK_SuperBuild
 然后qt选择5，一定不要qttest和test，上面某个与qtest和test会让编译时下载ctk_Data
 这样就生成了一个sln，只有ctk这个重要项目。它会生成CTKCore,CTKPluginFramework,CTKWidgets.dll,liborg_commontk_configadmin.dll,liborg_commontk_eventadmin.dll,liborg_commontk_log.dll,liborg_commontk_metatype.dll,liborg_commontk_plugingenerator_core.dll,liborg_commontk_plugingenerator_ui.dll
+20261221又使用windowsSDK10.26100重新编译了，增加了CMake_Debug_postFix=d
+只选择了
+CTK_BUILD_SHARED_LIBS
+CTK_ENABLE_PluginFramework
+CTK_ENABLE_Widgets
+CTK_LIB_Core
+CTK_LIB_PluginFramework
+CTK_PLUGIN_org.commontk.eventadmin
+
+
+[GitHub - myhhub/CTK-project: CTK完整教程(OSGI for C++ 实现 C++ Qt 模块化)。围绕 CTK Plugin Framework，探索 C++ 中的模块化技术，并能够基于 CTK 快速搭建 C++ 组件化框架。 · GitHub](https://github.com/myhhub/CTK-project)
+[GitHub - Waleon/CTK-examples: OSGI for C++ - 通往架构师之路 · GitHub](https://github.com/Waleon/CTK-examples)
 
 [octo/CTK-examples (gitee.com)](https://gitee.com/iotmedical/CTK-examples#https://gitee.com/link?target=http%3A%2F%2Fgitbook.cn%2Fgitchat%2Fcolumn%2F5ad02029f8164454a34a089b)
 

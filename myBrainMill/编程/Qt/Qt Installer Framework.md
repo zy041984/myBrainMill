@@ -13,7 +13,7 @@ installer有几个page，每个被安装的包可以包含脚本，可以离线�
         `<WizardShowPageList>true<`指的是左侧有竖着的那个窗口列表
 3. 在`config`文件夹里创建一个脚本文件`installscript.js`，内容就是关闭某个页面
 4. 在`package\com.我的公司.我的程序\meta`文件夹里创建一个配置文件`package.xml`，脚本、ui、ts、qm也放到这个文件夹里
-    `<Script>installscript.qs<`字段就是创建快捷方式的按钮的脚本
+    `<Script>installscript.qs<`字段就是创建快捷方式的按钮和软件随系统启动的注册表项的脚本
     `<UserInterface>readmecheckboxform.ui<`字段就是创建快捷方式的按钮的窗口
     `<Translation>zh_CN.qm<`字段就是创建快捷方式的按钮的窗口的翻译文件
 5. 在`package\com.我的公司.我的程序\meta`文件夹里创建一个脚本文件`installscript.qs`，内容就是响应按钮创建快捷方式
@@ -22,7 +22,7 @@ installer有几个page，每个被安装的包可以包含脚本，可以离线�
 8. 把要安装的内容压缩成zip文件，复制到`package\com.我的公司.我的程序\data`，zip文件不要有子文件夹，
 9. 使用`binarycreator`创建安装包，在cmd中切换到文件夹`E:\ImagePlayer\`输入
     `C:\Qt\QtIFW-4.8.0\bin\binarycreator.exe -c config\config.xml -p packages 我的安装程序.exe`
-10. 这样就会生成安装程序，执行完成后会在桌面和开始菜单添加快捷方式。
+10. 这样就会生成安装程序，执行完成后会在桌面和开始菜单添加快捷方式，在注册表添加启动项。
 11. 文件夹里的`maintenancetool.exe`是卸载工具，会自动删除安装目录和快捷方式
 ## 问题
 1. 翻译文件不好用
